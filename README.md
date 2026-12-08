@@ -88,9 +88,9 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin đầu bài
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
+- Họ và tên: Nguyễn Thành Tâm
+- Mã học viên: 2A202603933
+- Lớp: K5-Track1
 - Ngành đã chọn: Y tế / symptom checker / health assistant
 
 | Mục | File |

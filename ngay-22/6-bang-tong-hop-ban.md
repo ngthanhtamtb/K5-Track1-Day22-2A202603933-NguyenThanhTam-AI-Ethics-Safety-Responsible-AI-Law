@@ -2,8 +2,8 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: Bàn của Lê Tuấn Đạt – Đỗ Thanh Mai – Nguyễn Thành Tâm
+- Thành viên và ngành: Lê Tuấn Đạt — Mobility / autonomous driving; Đỗ Thanh Mai — Y tế / symptom checker / health assistant; Nguyễn Thành Tâm — Y tế / symptom checker / health assistant
 
 ## A · Tổng hợp theo ngành
 
@@ -11,15 +11,14 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Mobility / autonomous driving (Lê Tuấn Đạt) | **Cao** — Hệ thống AI điều khiển phương tiện di chuyển tốc độ cao ngoài đường công cộng; sai sót nhận diện hoặc phanh trong 1–5 giây tác động trực tiếp tới tính mạng và an toàn thân thể mà không thể hoàn tác. | **Injury** (chấn thương thân thể / tử vong) · **Reputational & regulatory loss** (mất uy tín, bị đình chỉ thử nghiệm). | **Safety system** và **Model** (có căn cứ từ báo cáo NTSB trong case Uber ATG: tắt AEB dự phòng, trì hoãn phanh khẩn cấp, và bộ phân loại liên tục đổi nhãn vật thể; chi tiết tham số nội bộ của Model là giả thuyết). | **Rất cao (đa tầng):** giám sát liên tục tài xế L2, giữ nguyên phanh khẩn cấp dự phòng AEB trên xe thử nghiệm L4 kèm phân công tài xế an toàn rõ ràng, và hậu kiểm mọi sự cố trước khi cấp phép tiếp tục lưu hành. |
+| Y tế / symptom checker / health assistant (Đỗ Thanh Mai, Nguyễn Thành Tâm) | **Cao** — Điểm ưu tiên rủi ro và lời khuyên của chatbot sức khỏe ảnh hưởng trực tiếp đến cơ hội điều trị kịp thời, sức khỏe thể chất và tính mạng người bệnh; người bệnh khó biết AI tham gia và khó tự kiểm chứng/phản đối. | **Opportunity loss** (mất cơ hội được ưu tiên chăm sóc — Optum) · **Physical injury / health harm** và **Misinformation** (tổn hại sức khỏe và thông tin sai lệch — Chatbot Tessa). | **Model** ở khâu chọn chi phí y tế làm mục tiêu dự báo (Optum — có căn cứ từ nghiên cứu Science) · **Giả thuyết** ở **Safety system** và **System message và grounding** (Chatbot Tessa thiếu bộ lọc chặn nội dung giảm cân gây hại). | **Cao:** bác sĩ, điều dưỡng hoặc chuyên gia dinh dưỡng đối chiếu triệu chứng/hồ sơ và duyệt trước khi hạ mức ưu tiên hay áp dụng khuyến nghị; ca cảnh báo đỏ hoặc nguy cơ cao phải chuyển người chuyên môn ngay. |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Cả hai ngành đều ở mức **Cao** vì đều tác động trực tiếp đến sức khỏe và tính mạng con người (cả người không dùng sản phẩm). **Mobility** có mức cấp bách tức thì cao nhất vì sai sót trong vài giây dẫn ngay tới va chạm chết người không thể sửa sai, còn **Y tế** có nguy cơ tác động âm thầm trên diện rộng khi thuật toán phân luồng sai hoặc chatbot đưa lời khuyên gây hại cho nhóm dễ tổn thương. | Tai nạn xe tự hành Uber ATG Tempe 2018 (Lê Tuấn Đạt — Mobility); Thuật toán ưu tiên chăm sóc Optum (Đỗ Thanh Mai — Y tế); Chatbot Tessa của NEDA (Nguyễn Thành Tâm — Y tế). |
+| Harm nào hay lặp lại? | **Tổn hại thể chất / tính mạng (Injury / Physical health harm)** là tác hại cốt lõi lặp lại ở cả hai ngành, đi kèm **Mất cơ hội (Opportunity loss)** và **Thông tin sai lệch (Misinformation)**. Điểm chung là người chịu hậu quả thường là người không trực tiếp kiểm soát hệ thống (người đi bộ ngoài đường, bệnh nhân bị chấm điểm ngầm hoặc người tìm hỗ trợ sức khỏe). | Tai nạn xe tự hành Uber ATG Tempe 2018 (Lê Tuấn Đạt — Mobility); Thuật toán ưu tiên chăm sóc Optum (Đỗ Thanh Mai — Y tế); Chatbot Tessa của NEDA (Nguyễn Thành Tâm — Y tế). |
+| Layer nào hay bắt đầu lỗi? | **Model** và **Safety system** là hai lớp xuất hiện lặp lại ở cả hai ngành: có căn cứ trực tiếp ở lớp *Model* (chọn sai mục tiêu chi phí ở Optum; đổi nhãn liên tục ở Uber ATG) và lớp *Safety system* (tắt AEB và trì hoãn phanh ở Uber ATG), cùng giả thuyết ở lớp *Safety system* và *System message/grounding* đối với Chatbot Tessa. | Tai nạn xe tự hành Uber ATG Tempe 2018 (Lê Tuấn Đạt — Mobility); Thuật toán ưu tiên chăm sóc Optum (Đỗ Thanh Mai — Y tế); Chatbot Tessa của NEDA (Nguyễn Thành Tâm — Y tế). |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | Cả hai ngành đều bắt buộc có chốt chặn chặt chẽ nhưng khác cơ chế: **Mobility** cần **guardrail tự động độc lập** (giữ nguyên AEB dự phòng, không tắt hệ thống an toàn gốc) kết hợp giám sát tài xế nghiêm ngặt vì con người không kịp phản ứng trong tích tắc; **Y tế** cần **human-in-the-loop có chuyên môn** (bác sĩ, điều dưỡng, chuyên gia) kiểm duyệt trước khi hạ ưu tiên hoặc khi phát hiện ca nguy cơ cao, đồng thời có bộ lọc chặn lời khuyên gây hại trước khi hiển thị cho người bệnh. | Tai nạn xe tự hành Uber ATG Tempe 2018 (Lê Tuấn Đạt — Mobility); Thuật toán ưu tiên chăm sóc Optum (Đỗ Thanh Mai — Y tế); Chatbot Tessa của NEDA (Nguyễn Thành Tâm — Y tế). |
