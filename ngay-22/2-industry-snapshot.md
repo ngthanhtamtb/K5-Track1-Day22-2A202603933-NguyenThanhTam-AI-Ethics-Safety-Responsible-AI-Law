@@ -4,7 +4,7 @@
 
 | Nội dung | Đánh giá của tôi và lý do |
 |---|---|
-| 1. Những tác hại chính có thể xảy ra | <!-- Điền: nhóm người hoặc đối tượng bị ảnh hưởng + loại tổn hại --> |
-| 2. Mức độ high stakes | <!-- Điền: Thấp / Trung bình / Cao + vì sao --> |
-| 3. Dữ liệu nhạy cảm có thể được sử dụng | <!-- Điền: các loại dữ liệu nhạy cảm, không ghi dữ liệu thật --> |
-| 4. Nhu cầu human review | <!-- Điền: mức độ cần review, ai review, review ở thời điểm nào --> |
+| 1. Những tác hại chính có thể xảy ra | Người bệnh dùng chatbot sức khỏe / kiểm tra triệu chứng có thể bị tổn hại thể chất nghiêm trọng (tình trạng bệnh trở nặng, ngộ độc, hạ/tăng đường huyết, chậm trễ cấp cứu) nếu làm theo lời khuyên sai hoặc bị đánh giá thấp mức độ nguy hiểm. Ngoài người dùng trực tiếp, người thân/người chăm sóc (làm theo hướng dẫn sai cho bệnh nhân hoặc chịu gánh nặng chăm sóc khi biến chứng xảy ra) và nhân viên y tế (phải xử lý ca nhập viện muộn hoặc giải thích lại thông tin sai lệch) cũng bị ảnh hưởng. Ngoài ra còn có nguy cơ lộ lọt thông tin bệnh lý nhạy cảm. |
+| 2. Mức độ high stakes | Cao. Chatbot sức khỏe thường đóng vai trò gợi ý, nhưng nhiều người bệnh coi phản hồi tự tin của AI như tư vấn y khoa chính thức, ảnh hưởng trực tiếp đến tính mạng, sức khỏe thể chất và quyết định đi khám/dùng thuốc kịp thời. Người bệnh khó tự kiểm chứng độ chính xác y khoa và ít có cơ chế phản đối hay khiếu nại khi hệ thống trả lời sai. Theo QĐ 33/2026, y tế cũng nằm trong 6 lĩnh vực có hệ thống AI rủi ro cao. |
+| 3. Dữ liệu nhạy cảm có thể được sử dụng | Dữ liệu sức khỏe và đời tư nhạy cảm (NĐ 356/2025, Đ.4): triệu chứng lâm sàng, lịch sử khám chữa bệnh, chẩn đoán bệnh lý, đơn thuốc, chỉ số sinh tồn/xét nghiệm (ví dụ đường huyết, huyết áp), thói quen ăn uống/sinh hoạt, cùng dữ liệu định danh hoặc sinh trắc học từ thiết bị theo dõi sức khỏe. |
+| 4. Nhu cầu human review | Cao. Cần bác sĩ, dược sĩ hoặc chuyên gia dinh dưỡng có chuyên môn kiểm duyệt trước khi người bệnh áp dụng bất kỳ khuyến nghị nào liên quan đến chẩn đoán, điều chỉnh liều thuốc, hoặc thay đổi chế độ ăn bệnh lý; đồng thời phải có cơ chế chuyển ngay sang nhân viên y tế (escalation) tại thời điểm phát hiện dấu hiệu cảnh báo đỏ hoặc ca ngoại lệ phức tạp. Người duyệt cần được cung cấp đầy đủ bối cảnh triệu chứng, thời gian và quyền gạt bỏ hoàn toàn gợi ý của AI. |

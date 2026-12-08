@@ -91,7 +91,7 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 - Họ và tên: <!-- Điền -->
 - Mã học viên: <!-- Điền -->
 - Lớp: <!-- Điền -->
-- Ngành đã chọn: <!-- Chọn đúng một: HR / tuyển dụng · Giáo dục / AI tutor · Y tế / symptom checker / health assistant · Mobility / autonomous driving · Media / news / social / political assistant · Content creator -->
+- Ngành đã chọn: Y tế / symptom checker / health assistant
 
 | Mục | File |
 |---|---|
